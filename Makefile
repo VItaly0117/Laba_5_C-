@@ -1,6 +1,6 @@
 CXX = g++
 CXXFLAGS = -std=c++17 -O2 -Wall -I.
-SRC = main.cpp $(wildcard zhenya/*.cpp vitalii/*.cpp maksym/*.cpp)
+SRC = $(wildcard *.cpp)
 
 lab5: $(SRC) mymath.h
 	$(CXX) $(CXXFLAGS) -o $@ $(SRC)
