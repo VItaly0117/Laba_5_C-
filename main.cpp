@@ -1,4 +1,4 @@
-// Автор: Віталій.
+// Автор: Женя.
 
 #include <stdlib.h>
 #include "mymath.h"
